@@ -21,6 +21,17 @@ In roughly this order:
    blocks in `next/components/` and `optimizer/src/` are left.
 2. Everything else below, by area.
 
+## Temporarily disabled
+
+- **Academic setup: `…/academic-setup` only enrolls.** `AcademicSetupForm`,
+  `StudyEnrollPrompt` and the study read they need are commented out in
+  `next/app/[locale]/(study)/study/[siteSlug]/academic-setup/page.tsx`; the page
+  renders `StudyEnrollForm`, and `StudySetupGate`'s box asks for enrollment.
+  Restore by uncommenting those blocks, deleting `StudyEnrollForm` with the
+  enroll-only strings (`enrollForm*`, `enrolled*`, `openStudy`, `enrollResume*`),
+  and putting the gate's box back on `resumeTitle`/`resumeBody`/`resume` — the
+  setup copy stays in `UI_STRINGS_PACK.onboarding.academicSetup`.
+
 ## Study hostnames
 
 `lbe.scriptr.uk` serves the `lbe` study from the same build and deployment as the

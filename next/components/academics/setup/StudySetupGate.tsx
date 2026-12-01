@@ -23,7 +23,8 @@ const toSnapshot = (record: StudySetupRecord) =>
 /**
  * Sends a reader who has no academic profile for this study to the study's
  * setup page — unless they dismissed it, in which case it offers the link back
- * instead of doing it again.
+ * instead of doing it again. The box asks for enrollment while the setup form
+ * is off.
  *
  * Client-side on purpose: a guest's profile lives in this browser, so the server
  * cannot answer the question, and reading the session here keeps the study pages
@@ -79,6 +80,7 @@ export const StudySetupGate = ({
   // comes from `record` above, which is the same value.
   return (
     <Box key={snapshot} className='ui-stack ui-above-inside gap-2 p-3'>
+      {/* Academic setup's box, back with the form.
       <Text className='ui-body-strong'>
         {ui.onboarding.academicSetup.resumeTitle}
       </Text>
@@ -87,6 +89,16 @@ export const StudySetupGate = ({
       </Text>
       <NextLink href={setupPath} className='button button-sm w-fit'>
         {ui.onboarding.academicSetup.resume}
+      </NextLink>
+      */}
+      <Text className='ui-body-strong'>
+        {ui.onboarding.academicSetup.enrollResumeTitle}
+      </Text>
+      <Text className='ui-caption'>
+        {ui.onboarding.academicSetup.enrollResumeBody}
+      </Text>
+      <NextLink href={setupPath} className='button button-sm solid w-fit'>
+        {ui.onboarding.academicSetup.enrollResume}
       </NextLink>
     </Box>
   )
