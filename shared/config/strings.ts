@@ -1030,6 +1030,40 @@ export const UI_STRINGS_PACK = {
         en: 'We could not enroll you in this study. Please try again.',
         mk: 'Не можевме да те запишеме на овој смер. Обиди се повторно.',
       },
+      /** The setup page's own copy while the subject form is off and it only
+       * enrolls. */
+      enrollFormTitle: {
+        en: 'Enroll in this study',
+        mk: 'Запиши се на овој смер',
+      },
+      enrolledTitle: {
+        en: 'Enrolled in this study',
+        mk: 'Запишан си на овој смер',
+      },
+      enrollFormBody: (studyName: string): LocalizedText => ({
+        en: `Enroll in ${studyName} to see its feed, subjects and calendar.`,
+        mk: `Запиши се на ${studyName} за да ги гледаш неговите објави, предмети и календар.`,
+      }),
+      enrollSignInBody: {
+        en: 'Sign in to enroll in this study.',
+        mk: 'Најави се за да се запишеш на овој смер.',
+      },
+      enrolledBody: (studyName: string): LocalizedText => ({
+        en: `You are enrolled in ${studyName}.`,
+        mk: `Запишан си на ${studyName}.`,
+      }),
+      openStudy: { en: 'Open the study', mk: 'Отвори го смерот' },
+      /** The study gate's box while the setup form is off: it asks for the
+       * enrollment that replaced the year marking. */
+      enrollResumeTitle: {
+        en: 'You are not enrolled in this study',
+        mk: 'Не си запишан на овој смер',
+      },
+      enrollResumeBody: {
+        en: 'Enroll to see this study’s subjects and what its students share.',
+        mk: 'Запиши се за да ги гледаш предметите на овој смер и материјалите што ги делат студентите.',
+      },
+      enrollResume: { en: 'Enroll', mk: 'Запиши се' },
       /** Above the form's actions: completion is not required to continue. */
       optionalNote: {
         en: 'Marking subjects is optional — you can leave this empty and add them later from your profile.',
